@@ -1,5 +1,10 @@
 # ✈️ FAIR FLIGHT — Real-time Airfare Price Index for India (APIx)
 
+[![CI](https://github.com/akshmitsharma40-hub/fair-flight/actions/workflows/ci.yml/badge.svg)](https://github.com/akshmitsharma40-hub/fair-flight/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg)
+![Node.js 22](https://img.shields.io/badge/Node.js-22-5FA04E.svg)
+
 ![Architecture](docs/architecture.svg)
 
 **FAIR FLIGHT** (Formal Airfare Index for Reporting — *fares, measured fairly*) is a production-grade proof-of-concept that gives India's **MoSPI / RBI** a *daily, web-scraped airfare index* — the exact class of dynamic-services data the **CPI Base Year 2024=100 revision** mandates, mapped to **COICOP-2018 Division 07 (07.3.1.2 — Passenger transport by air)**.
