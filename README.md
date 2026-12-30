@@ -93,8 +93,6 @@ Demo credentials: `analyst@mospi.gov.in` / `fairflight-demo` (600 req/min instit
 
 See **[DEPLOY.md](DEPLOY.md)** — a Render Blueprint (`render.yaml`) ships in-repo: *New → Blueprint → pick the repo → done.* Docker/Fly instructions and the env-var table are included.
 
-Regenerate README screenshots any time with `python scripts/capture_screenshots.py` (needs the dev server up).
-
 ---
 
 ## 📐 Methodology (short form)
